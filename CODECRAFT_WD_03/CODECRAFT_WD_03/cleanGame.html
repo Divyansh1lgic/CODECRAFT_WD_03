@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cleanGame</title>
+    <link rel="stylesheet" href="cleangame.css">
+</head>
+<body>
+    <p class="title">Rock Paper Scissors</p>
+  <button onclick="
+  pickComputerMove();
+
+  compareMove('Rock');
+    " class="x"> 
+    <img src="images/rock-emoji.png" class="move-icon">
+  
+  </button>
+
+  <button onclick="
+  pickComputerMove();
+  
+  compareMove('Paper');
+  " class="x">
+  <img src="images/paper-emoji.png" class="move-icon">
+  
+  </button>
+
+  <button onclick="
+  pickComputerMove();
+
+  compareMove('Scissors');
+  " class="x">
+  <img src="images/scissors-emoji.png" class="move-icon">
+   
+  </button>
+
+  <p class="js-score  score"></p>
+  
+  <p class="js-result result"></p>
+
+  <p class="js-show show"></p>
+
+  <button onclick="
+  score.Wins = 0;
+  score.Losses = 0;
+  score.Ties = 0;
+  updateScoreElement();
+  " class="Reset">
+    Reset Button
+  </button>
+
+  <button class="auto-play-button" onclick="
+  autoplay()
+  ">Auto Play</button>
+  
+
+    <script src="cleangame.js"></script>
+</body>
+</html>
